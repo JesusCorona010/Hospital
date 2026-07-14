@@ -1,3 +1,40 @@
+/* ==========================================================
+   Animación de entrada para las citas
+   Al cargar la lista, cada elemento aparece con un
+   fade-in + deslizamiento suave hacia arriba, para dar
+   una sensación de carga más fluida al usuario.
+   ========================================================== */
+@keyframes apareceCita {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#listaCitas li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: apareceCita 0.3s ease-in-out; /* efecto de entrada */
+}
+
+/* Transición suave al pasar el mouse sobre el botón de búsqueda */
+.filtro button {
+  background-color: #1f6f4a;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease; /* evita el cambio brusco de color */
+}
+
 * {
   box-sizing: border-box;
   font-family: Arial, Helvetica, sans-serif;
