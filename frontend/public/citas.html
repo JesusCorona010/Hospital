@@ -1,35 +1,73 @@
 <!DOCTYPE html>
+<!-- Indica que el documento utiliza HTML5 -->
 <html lang="es">
 <head>
+  <!-- Configuración de caracteres -->
   <meta charset="UTF-8" />
+
+  <!-- Hace que la página sea responsiva en dispositivos móviles -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título que aparece en la pestaña del navegador -->
   <title>HOSPITALIA - Citas</title>
+
+  <!-- Enlace al archivo de estilos CSS -->
   <link rel="stylesheet" href="css/citas.css" />
 </head>
+
 <body>
 
+  <!-- Encabezado principal de la aplicación -->
   <header class="topbar">
     <h1>HOSPITALIA</h1>
     <p>Módulo de Citas</p>
   </header>
 
+  <!-- Contenedor principal del contenido -->
   <main class="contenedor">
+
+    <!-- Sección para filtrar las citas por médico -->
     <section class="filtro">
+
+      <!-- Etiqueta del selector de médicos -->
       <label for="medicoId">Médico:</label>
+
+      <!-- Lista desplegable con los médicos disponibles -->
       <select id="medicoId">
+
+        <!-- Opción del primer médico -->
         <option value="1">Dra. Martínez - Medicina General</option>
+
+        <!-- Opción del segundo médico -->
         <option value="2">Dr. Ramírez - Pediatría</option>
+
       </select>
+
+      <!-- Botón para realizar la búsqueda de citas -->
       <button id="btnBuscar">Buscar citas</button>
+
     </section>
 
+    <!-- Sección donde se mostrarán las citas encontradas -->
     <section class="lista-citas">
+
+      <!-- Título de la sección -->
       <h2>Citas programadas</h2>
-      <p id="mensajeEstado">Selecciona un médico y presiona "Buscar citas".</p>
+
+      <!-- Mensaje inicial antes de realizar la búsqueda -->
+      <p id="mensajeEstado">
+        Selecciona un médico y presiona "Buscar citas".
+      </p>
+
+      <!-- Lista donde JavaScript insertará dinámicamente las citas -->
       <ul id="listaCitas"></ul>
+
     </section>
+
   </main>
 
+  <!-- Archivo JavaScript que contiene la lógica del módulo de citas -->
   <script src="js/citas.js"></script>
+
 </body>
 </html>
