@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOSPITALIA - Citas</title>
+  <link rel="stylesheet" href="css/citas.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>HOSPITALIA</h1>
+    <p>Módulo de Citas</p>
+  </header>
+
+  <main class="contenedor">
+    <section class="filtro">
+      <label for="medicoId">Médico:</label>
+      <select id="medicoId">
+        <option value="1">Dra. Martínez - Medicina General</option>
+        <option value="2">Dr. Ramírez - Pediatría</option>
+      </select>
+      <button id="btnBuscar">Buscar citas</button>
+    </section>
+
+    <section class="lista-citas">
+      <h2>Citas programadas</h2>
+      <p id="mensajeEstado">Selecciona un médico y presiona "Buscar citas".</p>
+      <ul id="listaCitas"></ul>
+    </section>
+  </main>
+
+  <script src="js/citas.js"></script>
+</body>
+</html>

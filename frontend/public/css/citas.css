@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f2f5f4;
+  color: #222;
+}
+
+.topbar {
+  background-color: #1f6f4a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.topbar p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.filtro {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filtro select {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  flex: 1;
+  min-width: 200px;
+}
+
+.filtro button {
+  background-color: #1f6f4a;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filtro button:hover {
+  background-color: #17573a;
+}
+
+.lista-citas {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.lista-citas h2 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #1f6f4a;
+}
+
+#listaCitas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#listaCitas li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#listaCitas li:last-child {
+  border-bottom: none;
+}
+
+.estado {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.estado.pendiente {
+  background-color: #d9a441;
+}
+
+.estado.confirmada {
+  background-color: #1f6f4a;
+}
+
+.estado.cancelada {
+  background-color: #b83c3c;
+}
+
+#mensajeEstado {
+  color: #666;
+  font-size: 14px;
+}
