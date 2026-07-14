@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOSPITALIA - Pacientes</title>
+  <link rel="stylesheet" href="css/pacientes.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>HOSPITALIA</h1>
+    <p>Módulo de Pacientes</p>
+  </header>
+
+  <main class="contenedor">
+    <div class="buscador">
+      <input id="inputBusqueda" type="text" placeholder="Buscar por nombre" />
+      <button id="btnBuscar">Buscar</button>
+      <button id="btnMostrarTodos" class="btn-secundario">Mostrar todos</button>
+    </div>
+
+    <section>
+      <h2>Lista de pacientes</h2>
+      <p id="mensajeEstado">Escribe un nombre y presiona buscar.</p>
+      <ul id="listaPacientes"></ul>
+    </section>
+  </main>
+
+  <script src="js/pacientes.js"></script>
+</body>
+</html>
