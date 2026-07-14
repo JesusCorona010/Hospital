@@ -157,3 +157,33 @@ body {
   color: #666;
   font-size: 14px;
 }
+
+/* ==========================================================
+   Ajustes para pantallas pequeñas (móviles)
+   En pantallas angostas el filtro y las citas se acomodan
+   en columna para que no se encimen los elementos.
+   ========================================================== */
+@media (max-width: 480px) {
+  .filtro {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filtro select,
+  .filtro button {
+    width: 100%;
+  }
+
+  #listaCitas li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+
+/* Efecto sutil al pasar el mouse sobre una cita, para indicar
+   que la fila es interactiva (útil si más adelante se agrega
+   la opción de ver detalle o cancelar la cita) */
+#listaCitas li:hover {
+  background-color: #fafafa;
+}
