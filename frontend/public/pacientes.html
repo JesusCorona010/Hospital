@@ -13,10 +13,15 @@
   </header>
 
   <main class="contenedor">
-    <button id="btnBuscar">Mostrar pacientes</button>
+    <div class="buscador">
+      <input id="inputBusqueda" type="text" placeholder="Buscar por nombre" />
+      <button id="btnBuscar">Buscar</button>
+      <button id="btnMostrarTodos" class="btn-secundario">Mostrar todos</button>
+    </div>
+
     <section>
       <h2>Lista de pacientes</h2>
-      <p id="mensajeEstado">Presiona el botón para cargar los pacientes.</p>
+      <p id="mensajeEstado">Escribe un nombre y presiona buscar.</p>
       <ul id="listaPacientes"></ul>
     </section>
   </main>
